@@ -5,11 +5,11 @@ import path from 'path';
 import { fileURLToPath } from "url";
 import { deleteImage } from '../utils/deleteImage.js';
 
-const myDB = client.db("olxClone");
+const myDB = client.db("OLX");
 const Products = myDB.collection("products");
 const Users = myDB.collection("users");
 const Favourites = myDB.collection("favourites");
-const Category = myDB.collection("category");
+const Category = myDB.collection("categorys");
 
 
 export const getAllProduct = async (req, res)=>{

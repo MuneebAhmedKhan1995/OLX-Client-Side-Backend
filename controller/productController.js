@@ -2,7 +2,7 @@
 import { client } from '../dbConfig.js';
 import { ObjectId } from 'mongodb';
 import jwt from 'jsonwebtoken';
-const myDB = client.db("olxClone");
+const myDB = client.db("OLX");
 const Products = myDB.collection("products");
 const Users = myDB.collection("users");
 

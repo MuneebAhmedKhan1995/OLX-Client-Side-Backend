@@ -2,7 +2,10 @@ import {v2 as cloudinary} from 'cloudinary'
 import dotenv from 'dotenv';
 
 dotenv.config()
-
+console.log('Cloudinary Config Check:');
+console.log('Cloud Name:', process.env.CLOUD_NAME);
+console.log('API Key:', process.env.CLOUDINARY_API_KEY);
+console.log('API Secret:', process.env.CLOUDINARY_API_SECRET ? '***Loaded***' : 'Missing');
 cloudinary.config({
   cloud_name: process.env.CLOUD_NAME,
   api_key: process.env.CLOUDINARY_API_KEY,
