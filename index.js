@@ -34,7 +34,7 @@ const app = express();
 const server = createServer(app);
 const io = new Server(server, {
     cors: {
-        origin: 'https://olx-client-side-frontend.vercel.app', 
+        origin: ['https://olx-client-side-frontend.vercel.app','http://localhost:5173','http://localhost:5174'], 
         methods: ['GET', 'POST'],
         credentials: true
     }
@@ -44,7 +44,7 @@ const port = process.env.PORT || 5000;
 
 app.use(
     cors({
-        origin: ["https://olx-client-side-frontend.vercel.app"],
+        origin: ["https://olx-client-side-frontend.vercel.app",'http://localhost:5173','http://localhost:5174'],
         credentials: true,
     })
 );
